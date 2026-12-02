@@ -1,0 +1,55 @@
+{
+  "fr": {
+    "png_original": {
+      "corrects": 3,
+      "total": 3,
+      "ecarts": []
+    },
+    "jpeg_degrade": {
+      "corrects": 3,
+      "total": 3,
+      "ecarts": []
+    }
+  },
+  "ar": {
+    "png_original": {
+      "corrects": 2,
+      "total": 3,
+      "ecarts": [
+        {
+          "champ": "adresse",
+          "attendu": "١٧ شارع الياسمين، حي النخيل",
+          "obtenu": "١١/ شارع الياسمين. حي النخيل"
+        }
+      ]
+    },
+    "jpeg_degrade": {
+      "corrects": 2,
+      "total": 3,
+      "ecarts": [
+        {
+          "champ": "adresse",
+          "attendu": "١٧ شارع الياسمين، حي النخيل",
+          "obtenu": "١1/ شارع الياسمين. حي النخيل"
+        }
+      ]
+    }
+  },
+  "comparaison_matricule_arabe": {
+    "attendu": "TEST-064829",
+    "modele_ara": "51-9ع1",
+    "modele_eng": "TEST-064829"
+  },
+  "global": {
+    "png_original": {
+      "corrects": 5,
+      "total": 6,
+      "precision_pourcent": 83.3
+    },
+    "jpeg_degrade": {
+      "corrects": 5,
+      "total": 6,
+      "precision_pourcent": 83.3
+    }
+  }
+}

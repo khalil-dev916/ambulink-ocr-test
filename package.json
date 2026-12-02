@@ -1,0 +1,16 @@
+{
+  "name": "ambulink-ocr-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test PFE ING-02 : extraction OCR français et arabe",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "ocr": "node src/ocr.mjs",
+    "evaluate": "node src/evaluate.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.5",
+    "tesseract.js": "7.0.0"
+  }
+}
